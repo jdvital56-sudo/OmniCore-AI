@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+node_modules/
+web_ui/node_modules/
+web_ui/dist/
+data/
+.pytest_cache/
+.env
+*.db
+*.png
+*.log
+.git/

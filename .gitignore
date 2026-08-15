@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Node / frontend
+node_modules/
+web_ui/node_modules/
+web_ui/dist/
+
+# Data & secrets
+*.db
+data/
+.env
+*.log
+
+# Demo chart exports
+charts_*.png
+price_trend.png
+
+# Third-party reference clones (re-clone: see README "External integrations")
+vendor/
